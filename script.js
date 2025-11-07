@@ -6,11 +6,9 @@ console.log("100+490")
 console.log("JavaScrit this fun")
 
 let name="Arththika";
-var age="21";
 const subject="Maths";
 
 console.log(name)
-console.log(age)
 console.log(subject)
 
 let favcolor=prompt("input your favourite color");
@@ -20,3 +18,13 @@ var quality=prompt("Enter quality");
 const price=300;
 let total=quality*price;
 console.log(total)
+
+let color;
+console.log(color)
+
+let firstname="Arththika"
+let lastname="Srikantha"
+console.log("my name is "+firstname+" "+lastname)
+
+let age=21;
+console.log(age,typeof  age)
